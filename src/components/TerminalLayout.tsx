@@ -79,8 +79,8 @@ export default function TerminalLayout({ children }: TerminalLayoutProps) {
   };
 
   return (
-    <div className="min-h-screen bg-[#121212] text-green-500 font-mono p-0 flex justify-center items-center">
-      <div className={`bg-[#1A1A1A] border border-green-700/40 rounded-md shadow-xl transition-all max-w-4xl w-full mx-auto overflow-hidden ${minimized ? 'h-12' : 'h-[80vh]'}`}>
+    <div className="min-h-screen bg-[#121212] text-green-500 font-mono">
+      <div className={`bg-[#1A1A1A] border-t border-green-700/40 shadow-xl transition-all w-full overflow-hidden ${minimized ? 'h-12' : 'h-screen'}`}>
         {/* Terminal header */}
         <div className="bg-[#0D0D0D] border-b border-green-900/40 px-4 py-2 flex justify-between items-center">
           <div className="flex items-center">
